@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio || Aidil Zacky Armadhani</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom CSS -->
+    <style>
+      /* 🔹 Agar paragraf rapi sejajar kanan-kiri */
+      #about p {
+        text-align: justify;
+        line-height: 1.7;
+        text-indent: 30px; /* Tambah sedikit lekukan di awal paragraf */
+      }
+
+      /* 🔹 Biar footer tidak terlalu mepet */
+      footer {
+        padding: 10px 0;
+        margin-top: 20px;
+      }
+
+      /* 🔹 Sedikit jarak antar bagian halaman */
+      section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#project">Project</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- Bagian Putih: Foto + Nama -->
+    <section class="jumbotron text-center">
+      <img
+        src="4ku.jpg"
+        alt="Aidil Zacky Armadhani"
+        width="200"
+        class="rounded-circle img-thumbnail shadow"
+      />
+      <h1 class="display-5 fw-bold mt-3">Aidil Zacky Armadhani</h1>
+      <p class="lead text-muted">Murid SMKN 1 Tanjungpandan</p>
+    </section>
+    <!-- Akhir Bagian Putih -->
+
+    <!-- About -->
+    <section id="about">
+      <div class="container text-center">
+        <div class="row mb-3">
+          <div class="col">
+            <h2>About Me</h2>
+          </div>
+        </div>
+
+        <div class="row justify-content-center text-start">
+          <div class="col-md-5">
+            <p>
+              Nama saya Aidil Zacky Armadhani, lahir di Dumai, 14 Oktober 2007. Saya adalah siswa SMK Negeri 1 Tanjung Pandan jurusan PPLG (Pengembangan Perangkat Lunak dan Gim). Saya dikenal sebagai pribadi yang rajin, disiplin, dan selalu ingin tahu hal baru. Saya sangat menyukai dunia teknologi dan pemrograman web, karena menurut saya membuat website itu menarik dan menantang. Kelebihan saya adalah mampu bekerja sama dengan baik dalam tim, sedangkan kekurangan saya adalah kadang terlalu fokus pada detail, tetapi saya sedang belajar menyeimbangkannya.
+            </p>
+          </div>
+          <div class="col-md-5">
+            <p>
+              Saya adalah seseorang yang mandiri, bertanggung jawab, dan memiliki semangat belajar tinggi. Saya senang mencoba hal-hal baru dan tidak mudah menyerah ketika menghadapi kesulitan. Dalam keseharian, saya suka membaca, mendengarkan musik, dan belajar tentang komputer. Saya percaya bahwa dengan kerja keras dan disiplin, setiap impian bisa tercapai. Cita-cita saya adalah menjadi orang yang sukses dan berguna bagi keluarga serta masyarakat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir About -->
+
+    <!-- Projects -->
+    <section id="project" class="mt-3">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col">
+            <h2>Projects</h2>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="komp2.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <p class="card-text">Ini adalah sebuah Project pertama.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="komp3.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <p class="card-text">Ini adalah sebuah Project kedua.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="komp4.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <p class="card-text">Ini adalah sebuah Project ketiga.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Projects -->
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col mt-3">
+            <h2>Contact Me</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-6 mb-3">
+            <form>
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="exampleFormControlInput1"
+                  placeholder="name@example.com"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label for="exampleInputPassword1" class="form-label">Password</label>
+                <input type="password" class="form-control" id="exampleInputPassword1" />
+              </div>
+
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="exampleCheck1" />
+                <label class="form-check-label" for="exampleCheck1">Check me out</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Contact -->
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center">
+      <p>
+        Created by <a href="#" class="text-white fw-bold">Aidil Zacky Armadhani</a>
+      </p>
+    </footer>
+    <!-- Akhir Footer -->
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
